@@ -1,0 +1,156 @@
+@font-face {
+  font-family: "20 db";
+  src:
+    url("/fonts/20-db/20db.woff2") format("woff2"),
+    url("./fonts/20-db/20db.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("./fonts/open-sans/OpenSans.woff2") format("woff2"),
+    url("./fonts/open-sans/OpenSans.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-image: url("./images/jose-larrazolo-S8bde3hkBR8-unsplash.jpg");
+  background-position: center;
+  background-size: cover;
+
+  font-family: "Open Sans", sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  max-width: 80%;
+  height: 100vh;
+  margin: 0 auto;
+}
+
+.img-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+}
+.img-container img {
+  object-fit: cover;
+  width: 100%;
+}
+.img-container > div {
+  position: absolute;
+  top: 15%;
+
+  font-family: "20 db", sans-serif;
+
+  color: white;
+  background-color: rgba(255, 255, 255, 0.3);
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+.img-container > div > div {
+  display: flex;
+  align-items: center;
+}
+.img-container > div img {
+  width: 100px;
+  margin-left: 1rem;
+}
+.img-container span {
+  position: absolute;
+  top: 95%;
+
+  text-align: center;
+  color: white;
+  width: 100%;
+}
+.img-container span a {
+  color: white;
+}
+
+.user-info {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+
+  padding: 3rem;
+  color: white;
+  background-color: #1c1c1c;
+  width: 100%;
+  height: 100%;
+}
+
+.user-info > p {
+  margin-bottom: 2rem;
+}
+.user-info form {
+}
+.user-info form h2 {
+  font-family: "20 db", sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+section {
+  /* padding: 1rem; */
+  margin-bottom: 1rem;
+}
+section div {
+  display: flex;
+  column-gap: 3rem;
+  margin-bottom: 0.5rem;
+}
+section div div {
+  display: flex;
+  flex-direction: column;
+}
+section label {
+  margin-bottom: 0.2rem;
+  letter-spacing: 0.1rem;
+  font-size: 0.8rem;
+}
+label span {
+  color: #d01012;
+}
+.optional-forms {
+  color: white;
+}
+section input {
+  border-radius: 3px;
+  border: none;
+  /* font-weight: bold; */
+}
+input:user-invalid {
+  outline-color: #d01012;
+  border: 2px solid #d01012;
+}
+
+input:focus {
+  box-shadow: 5px 3px 10px rgba(255, 255, 255, 0.3);
+}
+form button {
+  background-color: #d01012;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 3px;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+form div:last-of-type a {
+  color: #d01012;
+}

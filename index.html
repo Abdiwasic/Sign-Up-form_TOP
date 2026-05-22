@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css-reset.style.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>SignUp Form</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="img-container">
+        <div>
+          <div>
+            <img src="./images/lego-logo.png" alt="lego-logo" />
+            X
+            <img
+              src="./images/wall-e-logo-png_seeklogo-151299.png"
+              alt="wall_e-logo"
+            />
+          </div>
+
+          <h1>Hello!</h1>
+        </div>
+        <img
+          src="./images/jason-leung-1DjbGRDh7-E-unsplash.jpg"
+          alt="Wall-E-robot"
+        />
+        <span>
+          Photo by
+          <a
+            href="https://unsplash.com/@ninjason?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Jason Leung</a
+          >
+          on
+          <a
+            href="https://unsplash.com/photos/yellow-and-gray-robot-toy-1DjbGRDh7-E?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Unsplash</a
+          >
+        </span>
+      </div>
+      <div class="user-info">
+        <p>
+          I designed this custom LEGO-inspired form project based on the movie
+          WALL·E, combining playful colors, creative layouts, and interactive
+          inputs to capture the charm, adventure, and futuristic feeling of the
+          beloved animated story.
+        </p>
+        <form action="#">
+          <h2>Tell us who you are!</h2>
+          <section>
+            <div>
+              <div>
+                <label for="first-name">First Name<span>*</span></label>
+                <input type="text" id="first-name" name="first-name" required />
+              </div>
+              <div>
+                <label for="last-name"
+                  >Last Name
+                  <span class="optional-forms">(optional)</span></label
+                >
+                <input type="text" id="last-name" name="last-name" />
+              </div>
+            </div>
+
+            <div>
+              <div>
+                <label for="email">Email<span>*</span></label>
+                <input type="email" name="email" id="email" required />
+              </div>
+
+              <div>
+                <label for="phone"
+                  >Phone Number
+                  <span class="optional-forms">(optional)</span></label
+                >
+                <input type="tel" name="phone" id="phone" />
+              </div>
+            </div>
+
+            <div>
+              <div>
+                <label for="password">Password<span>*</span></label>
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  required
+                  minlength="8"
+                />
+              </div>
+
+              <div>
+                <label for="conf-password"
+                  >Confirm Password<span>*</span></label
+                >
+                <input
+                  type="password"
+                  name="conf-password"
+                  id="conf-password"
+                  required
+                  minlength="8"
+                />
+              </div>
+            </div>
+          </section>
+
+          <button type="submit">Create Account</button>
+
+          <div>
+            <p>Already have an account? <a href="#">Log in</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
